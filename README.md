@@ -49,6 +49,21 @@ flow normally and redirect to /thanks.html.
 To change the destination address, replace `formsubmit.co/dan@lockwoodig.com`
 in both forms.
 
+## Team preview
+
+Live at **https://lockwoodig.github.io/lockwoodig-website/** (GitHub Pages,
+repo `LockwoodIG/lockwoodig-website`, served from the `gh-pages` branch).
+To update the preview after editing `site/`:
+
+```bash
+git add -A && git commit -m "update site" && git branch -D gh-pages ; git subtree split --prefix site -b gh-pages && git push -f origin gh-pages
+```
+
+Note: the preview's forms are wired for production — a submission there will
+trigger the formsubmit.co activation email and then redirect to
+lockwoodig.com/thanks.html (dead until launch). Tell reviewers to skip
+submitting the forms.
+
 ## Deploying
 
 The site is plain static files — any host works:
