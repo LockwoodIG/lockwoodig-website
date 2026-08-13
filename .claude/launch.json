@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lockwoodig-site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8741", "--directory", "D:\\Website Revamp\\site"],
+      "port": 8741
+    }
+  ]
+}
